@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Okap · konfigurator wiaty</title>
+<title>Przykładowe demo · konfigurator wiaty</title>
 <meta name="description" content="Skonfiguruj wiatę: wymiary, kąt dachu, kolor RAL. Cena orientacyjna na bieżąco i specyfikacja PDF.">
 <meta name="theme-color" content="#E8E5DF">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -28,7 +28,6 @@ button{cursor:pointer}
 
 /* nagłówek */
 .top{height:56px;display:flex;align-items:center;gap:12px;padding:0 20px;border-bottom:1px solid var(--rule);background:var(--paper)}
-.mark{width:30px;height:26px;flex:none}
 .brand{font-weight:600;font-size:18px;line-height:1.1;letter-spacing:-.02em}
 .brand small{display:block;font-weight:400;font-size:12px;color:var(--muted);letter-spacing:0;margin-top:-2px}
 .top .sp{flex:1}
@@ -187,8 +186,7 @@ details[open] summary::after{transform:rotate(-135deg) translate(-2px,0)}
 </head>
 <body>
 <header class="top">
-  <svg class="mark" viewBox="0 0 30 26" aria-hidden="true"><path d="M0 9.5 30 3v4L0 13.5z" fill="#2F5A4C"/><path d="M4 12.6h3V26H4zM23 6.5h3V26h-3z" fill="#1E201F"/></svg>
-  <div class="brand">Okap<small>Wiaty i pergole aluminiowe na wymiar</small></div>
+  <div class="brand">Przykładowe demo<small>Wiaty i pergole aluminiowe na wymiar</small></div>
   <div class="sp"></div>
   <button class="linkbtn" id="copyLink" type="button">Skopiuj link do konfiguracji</button>
 </header>
@@ -4128,7 +4126,7 @@ stream
 endstream`)}),f(5,()=>u(`<< /Length ${g.length} >>
 stream
 ${g}
-endstream`)),f(6,()=>u(`<< /Title (${_(n)}) /Producer (Okap) >>`));let m=c,d=`xref
+endstream`)),f(6,()=>u(`<< /Title (${_(n)}) /Producer (Konfigurator wiaty) >>`));let m=c,d=`xref
 0 7
 0000000000 65535 f 
 `;for(let w=1;w<=6;w++)d+=String(l[w]).padStart(10,"0")+` 00000 n 
